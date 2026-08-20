@@ -1,5 +1,6 @@
 import React from 'react';
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -27,6 +28,7 @@ function App() {
         <Footer />
         <RobotAssistant />
         <Analytics />
+        <SpeedInsights />
       </div>
     </ThemeProvider>
   );
